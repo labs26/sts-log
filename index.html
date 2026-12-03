@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121316">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="STS Log">
+<title>Shortcut to Size Tracker</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#/" class="brand" aria-label="Today">
+    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect x="3" y="12" width="4" height="8" rx="1"/><rect x="7.5" y="9" width="4" height="14" rx="1"/><rect x="12" y="14.5" width="8" height="3" rx="1"/><rect x="20.5" y="9" width="4" height="14" rx="1"/><rect x="25" y="12" width="4" height="8" rx="1"/></svg>
+    <span>STS Log</span>
+  </a>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#/" data-tab="today">Today</a>
+    <a href="#/history" data-tab="history">History</a>
+    <a href="#/data" data-tab="data">Export</a>
+  </nav>
+</header>
+<main id="view" tabindex="-1"></main>
+<div id="rest" class="rest" hidden></div>
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="program.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
