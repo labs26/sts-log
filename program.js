@@ -14,6 +14,12 @@ window.STS_PROGRAM = {
   "rest-pause": "Last set: to failure, rack 15 s, continue to failure again.",
   "drop set": "Last set: to failure, drop to your week-1 weight, continue to failure."
  },
+ "home_technique_text": {
+  "1": "Last set: to failure, rack 15 s, continue to failure again.",
+  "2": "Last set: to failure, rack 15 s, continue to failure again.",
+  "3": "3 s lowering on every rep. Last set: to failure, drop to a lighter bell or easier variation, continue to failure.",
+  "4": "3 s lowering on every rep. Last set: to failure, drop to a lighter bell or easier variation, continue to failure."
+ },
  "days": [
   {
    "order": 1,
@@ -35,7 +41,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Bench Press",
@@ -44,7 +51,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Bench Press",
@@ -53,7 +61,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Bench Press",
@@ -62,7 +71,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -81,7 +91,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Incline Bench Press",
@@ -90,7 +101,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Incline Bench Press",
@@ -99,7 +111,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Incline Bench Press",
@@ -108,7 +121,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -128,7 +142,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Triceps Pressdown",
@@ -138,7 +153,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Triceps Pressdown",
@@ -148,7 +164,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Triceps Pressdown",
@@ -158,7 +175,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -178,7 +196,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Lying Triceps Extension",
@@ -188,7 +207,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Lying Triceps Extension",
@@ -198,7 +218,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Lying Triceps Extension",
@@ -208,7 +229,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -227,7 +249,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 25,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Standing Calf Raise",
@@ -236,7 +259,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 20,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Standing Calf Raise",
@@ -245,7 +269,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Standing Calf Raise",
@@ -254,7 +279,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -274,7 +300,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 25,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Seated Calf Raise",
@@ -284,7 +311,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 20,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Seated Calf Raise",
@@ -294,7 +322,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Seated Calf Raise",
@@ -304,7 +333,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      }
@@ -325,7 +355,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Bench Press",
@@ -334,7 +365,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Bench Press",
@@ -343,7 +375,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Bench Press",
@@ -352,7 +385,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -371,7 +405,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Incline Dumbbell Press",
@@ -380,7 +415,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Incline Dumbbell Press",
@@ -389,7 +425,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Incline Dumbbell Press",
@@ -398,7 +435,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -418,7 +456,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Triceps Pressdown",
@@ -428,7 +467,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Triceps Pressdown",
@@ -438,7 +478,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Triceps Pressdown",
@@ -448,7 +489,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -468,7 +510,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Overhead Triceps Extension",
@@ -478,7 +521,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Dumbbell Overhead Triceps Extension",
@@ -488,7 +532,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Dumbbell Overhead Triceps Extension",
@@ -498,7 +543,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -517,7 +563,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 25,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Standing Calf Raise",
@@ -526,7 +573,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 20,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Standing Calf Raise",
@@ -535,7 +583,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Standing Calf Raise",
@@ -544,7 +593,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -564,7 +614,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 25,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Seated Calf Raise",
@@ -574,7 +625,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 20,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Seated Calf Raise",
@@ -584,7 +636,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Seated Calf Raise",
@@ -594,7 +647,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      }
@@ -615,7 +669,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Bench Press",
@@ -624,7 +679,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Bench Press",
@@ -633,7 +689,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Bench Press",
@@ -642,7 +699,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -662,7 +720,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Reverse-Grip Incline Dumbbell Press",
@@ -672,7 +731,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Reverse-Grip Incline Dumbbell Press",
@@ -682,7 +742,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Reverse-Grip Incline Dumbbell Press",
@@ -692,7 +753,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -712,7 +774,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Triceps Pressdown",
@@ -722,7 +785,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Triceps Pressdown",
@@ -732,7 +796,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Triceps Pressdown",
@@ -742,7 +807,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -761,7 +827,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Close-Grip Bench Press",
@@ -770,7 +837,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Close-Grip Bench Press",
@@ -779,7 +847,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Close-Grip Bench Press",
@@ -788,7 +857,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -807,7 +877,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 25,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Standing Calf Raise",
@@ -816,7 +887,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 20,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Standing Calf Raise",
@@ -825,7 +897,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Standing Calf Raise",
@@ -834,7 +907,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -854,7 +928,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 25,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Seated Calf Raise",
@@ -864,7 +939,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 20,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Seated Calf Raise",
@@ -874,7 +950,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Seated Calf Raise",
@@ -884,12 +961,315 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      }
     ]
-   }
+   },
+   "home": [
+    {
+     "slot": 1,
+     "key": "Chest & Triceps|home|1|Kettlebell Bench Press",
+     "label": "Kettlebell Bench Press",
+     "kind": "main",
+     "anchor": true,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Kettlebell Bench Press",
+       "wger_names": [
+        "Kettlebell Bench Press"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "On the bench, 2x16 kg (2x20 once bought). Weeks 3-4: 1 s pause at the bottom."
+      },
+      "2": {
+       "label": "Kettlebell Bench Press",
+       "wger_names": [
+        "Kettlebell Bench Press"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "On the bench, 2x16 kg (2x20 once bought). Weeks 3-4: 1 s pause at the bottom."
+      },
+      "3": {
+       "label": "Kettlebell Bench Press",
+       "wger_names": [
+        "Kettlebell Bench Press"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "On the bench, 2x16 kg (2x20 once bought). Weeks 3-4: 1 s pause at the bottom."
+      },
+      "4": {
+       "label": "Kettlebell Bench Press",
+       "wger_names": [
+        "Kettlebell Bench Press"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "On the bench, 2x16 kg (2x20 once bought). Weeks 3-4: 1 s pause at the bottom."
+      }
+     }
+    },
+    {
+     "slot": 2,
+     "key": "Chest & Triceps|home|2|Feet-Elevated Push-Up",
+     "label": "Feet-Elevated Push-Up",
+     "kind": "main",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Feet-Elevated Push-Up",
+       "wger_names": [
+        "Feet-Elevated Push-Up"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "Feet on the bench. Too easy: put an 8-16 kg bell in a backpack."
+      },
+      "2": {
+       "label": "Feet-Elevated Push-Up",
+       "wger_names": [
+        "Feet-Elevated Push-Up"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "Feet on the bench. Too easy: put an 8-16 kg bell in a backpack."
+      },
+      "3": {
+       "label": "Weighted Feet-Elevated Push-Up",
+       "wger_names": [
+        "Weighted Feet-Elevated Push-Up"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Feet on the bench. Too easy: put an 8-16 kg bell in a backpack."
+      },
+      "4": {
+       "label": "Weighted Feet-Elevated Push-Up",
+       "wger_names": [
+        "Weighted Feet-Elevated Push-Up"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Feet on the bench. Too easy: put an 8-16 kg bell in a backpack."
+      }
+     }
+    },
+    {
+     "slot": 3,
+     "key": "Chest & Triceps|home|3|Kettlebell Lying Triceps Extension",
+     "label": "Kettlebell Lying Triceps Extension",
+     "kind": "main",
+     "anchor": true,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Kettlebell Lying Triceps Extension",
+       "wger_names": [
+        "Kettlebell Lying Triceps Extension"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "12 kg held by the horns. With bands: band pressdown from the door anchor (Swap)."
+      },
+      "2": {
+       "label": "Kettlebell Lying Triceps Extension",
+       "wger_names": [
+        "Kettlebell Lying Triceps Extension"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "12 kg held by the horns. With bands: band pressdown from the door anchor (Swap)."
+      },
+      "3": {
+       "label": "Kettlebell Lying Triceps Extension",
+       "wger_names": [
+        "Kettlebell Lying Triceps Extension"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "12 kg held by the horns. With bands: band pressdown from the door anchor (Swap)."
+      },
+      "4": {
+       "label": "Kettlebell Lying Triceps Extension",
+       "wger_names": [
+        "Kettlebell Lying Triceps Extension"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "12 kg held by the horns. With bands: band pressdown from the door anchor (Swap)."
+      }
+     }
+    },
+    {
+     "slot": 4,
+     "key": "Chest & Triceps|home|4|Kettlebell Overhead Triceps Extension",
+     "label": "Kettlebell Overhead Triceps Extension",
+     "kind": "main",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Kettlebell Overhead Triceps Extension",
+       "wger_names": [
+        "Kettlebell Overhead Triceps Extension"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "12/16 kg, both hands on the horns. Drop set: bench dips."
+      },
+      "2": {
+       "label": "Kettlebell Overhead Triceps Extension",
+       "wger_names": [
+        "Kettlebell Overhead Triceps Extension"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "12/16 kg, both hands on the horns. Drop set: bench dips."
+      },
+      "3": {
+       "label": "Kettlebell Overhead Triceps Extension",
+       "wger_names": [
+        "Kettlebell Overhead Triceps Extension"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "12/16 kg, both hands on the horns. Drop set: bench dips."
+      },
+      "4": {
+       "label": "Kettlebell Overhead Triceps Extension",
+       "wger_names": [
+        "Kettlebell Overhead Triceps Extension"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "12/16 kg, both hands on the horns. Drop set: bench dips."
+      }
+     }
+    },
+    {
+     "slot": 5,
+     "key": "Chest & Triceps|home|5|Single-Leg Calf Raise",
+     "label": "Single-Leg Calf Raise",
+     "kind": "calf",
+     "anchor": false,
+     "sets": 4,
+     "weeks": {
+      "1": {
+       "label": "Single-Leg Calf Raise",
+       "wger_names": [
+        "Single-Leg Calf Raise"
+       ],
+       "lo": 25,
+       "hi": 30,
+       "unit": "reps",
+       "note": "On the step holding 16 kg, full stretch at the bottom. Reps per leg."
+      },
+      "2": {
+       "label": "Single-Leg Calf Raise",
+       "wger_names": [
+        "Single-Leg Calf Raise"
+       ],
+       "lo": 15,
+       "hi": 20,
+       "unit": "reps",
+       "note": "On the step holding 16 kg, full stretch at the bottom. Reps per leg."
+      },
+      "3": {
+       "label": "Single-Leg Calf Raise",
+       "wger_names": [
+        "Single-Leg Calf Raise"
+       ],
+       "lo": 10,
+       "hi": 14,
+       "unit": "reps",
+       "note": "On the step holding 16 kg, full stretch at the bottom. Reps per leg."
+      },
+      "4": {
+       "label": "Single-Leg Calf Raise",
+       "wger_names": [
+        "Single-Leg Calf Raise"
+       ],
+       "lo": 6,
+       "hi": 9,
+       "unit": "reps",
+       "note": "On the step holding 16 kg, full stretch at the bottom. Reps per leg."
+      }
+     }
+    },
+    {
+     "slot": 6,
+     "key": "Chest & Triceps|home|6|Seated Kettlebell Calf Raise",
+     "label": "Seated Kettlebell Calf Raise",
+     "kind": "calf",
+     "anchor": false,
+     "sets": 4,
+     "weeks": {
+      "1": {
+       "label": "Seated Kettlebell Calf Raise",
+       "wger_names": [
+        "Seated Kettlebell Calf Raise"
+       ],
+       "lo": 25,
+       "hi": 30,
+       "unit": "reps",
+       "note": "On the bench, 2x16 kg on the knees, balls of feet on the step."
+      },
+      "2": {
+       "label": "Seated Kettlebell Calf Raise",
+       "wger_names": [
+        "Seated Kettlebell Calf Raise"
+       ],
+       "lo": 15,
+       "hi": 20,
+       "unit": "reps",
+       "note": "On the bench, 2x16 kg on the knees, balls of feet on the step."
+      },
+      "3": {
+       "label": "Seated Kettlebell Calf Raise",
+       "wger_names": [
+        "Seated Kettlebell Calf Raise"
+       ],
+       "lo": 10,
+       "hi": 14,
+       "unit": "reps",
+       "note": "On the bench, 2x16 kg on the knees, balls of feet on the step."
+      },
+      "4": {
+       "label": "Seated Kettlebell Calf Raise",
+       "wger_names": [
+        "Seated Kettlebell Calf Raise"
+       ],
+       "lo": 6,
+       "hi": 9,
+       "unit": "reps",
+       "note": "On the bench, 2x16 kg on the knees, balls of feet on the step."
+      }
+     }
+    }
+   ]
   },
   {
    "order": 2,
@@ -912,7 +1292,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Bent-Over Row",
@@ -922,7 +1303,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Dumbbell Bent-Over Row",
@@ -932,7 +1314,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Dumbbell Bent-Over Row",
@@ -942,7 +1325,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -961,7 +1345,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Wide-Grip Pulldown",
@@ -970,7 +1355,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Wide-Grip Pulldown",
@@ -979,7 +1365,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Wide-Grip Pulldown",
@@ -988,7 +1375,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1007,7 +1395,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Barbell Curl",
@@ -1016,7 +1405,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Barbell Curl",
@@ -1025,7 +1415,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Barbell Curl",
@@ -1034,7 +1425,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1053,7 +1445,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Incline Curl",
@@ -1062,7 +1455,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Dumbbell Incline Curl",
@@ -1071,7 +1465,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Dumbbell Incline Curl",
@@ -1080,7 +1475,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1100,7 +1496,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Hanging Leg Raise",
@@ -1110,7 +1507,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Weighted Hip Thrust (DB between feet)",
@@ -1120,7 +1518,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Smith Machine Hip Thrust",
@@ -1130,7 +1529,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1149,7 +1549,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Weighted Crunch",
@@ -1159,7 +1560,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Cable Crunch",
@@ -1168,7 +1570,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Machine Crunch",
@@ -1178,7 +1581,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1197,7 +1601,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Side Bend",
@@ -1207,7 +1612,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Cable Oblique Crunch",
@@ -1217,7 +1623,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Band Roundhouse Elbow",
@@ -1227,7 +1634,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      }
@@ -1249,7 +1657,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Bent-Over Row",
@@ -1259,7 +1668,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Dumbbell Bent-Over Row",
@@ -1269,7 +1679,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Dumbbell Bent-Over Row",
@@ -1279,7 +1690,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1299,7 +1711,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Seated Cable Row",
@@ -1309,7 +1722,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Seated Cable Row",
@@ -1319,7 +1733,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Seated Cable Row",
@@ -1329,7 +1744,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1348,7 +1764,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Barbell Curl",
@@ -1357,7 +1774,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Barbell Curl",
@@ -1366,7 +1784,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Barbell Curl",
@@ -1375,7 +1794,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1394,7 +1814,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Preacher Curl",
@@ -1403,7 +1824,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Preacher Curl",
@@ -1412,7 +1834,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Preacher Curl",
@@ -1421,7 +1844,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1441,7 +1865,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Hanging Leg Raise",
@@ -1451,7 +1876,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Weighted Hip Thrust (DB between feet)",
@@ -1461,7 +1887,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Smith Machine Hip Thrust",
@@ -1471,7 +1898,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1490,7 +1918,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Weighted Crunch",
@@ -1500,7 +1929,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Cable Crunch",
@@ -1509,7 +1939,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Machine Crunch",
@@ -1519,7 +1950,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1538,7 +1970,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Side Bend",
@@ -1548,7 +1981,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Cable Oblique Crunch",
@@ -1558,7 +1992,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Band Roundhouse Elbow",
@@ -1568,7 +2003,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      }
@@ -1590,7 +2026,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Bent-Over Row",
@@ -1600,7 +2037,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Dumbbell Bent-Over Row",
@@ -1610,7 +2048,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Dumbbell Bent-Over Row",
@@ -1620,7 +2059,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1639,7 +2079,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Wide-Grip Pulldown",
@@ -1648,7 +2089,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Wide-Grip Pulldown",
@@ -1657,7 +2099,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Wide-Grip Pulldown",
@@ -1666,7 +2109,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1685,7 +2129,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Barbell Curl",
@@ -1694,7 +2139,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Barbell Curl",
@@ -1703,7 +2149,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Barbell Curl",
@@ -1712,7 +2159,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1731,7 +2179,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Concentration Curl",
@@ -1740,7 +2189,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Dumbbell Concentration Curl",
@@ -1749,7 +2199,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Dumbbell Concentration Curl",
@@ -1758,7 +2209,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1778,7 +2230,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Hanging Leg Raise",
@@ -1788,7 +2241,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Weighted Hip Thrust (DB between feet)",
@@ -1798,7 +2252,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Smith Machine Hip Thrust",
@@ -1808,7 +2263,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1827,7 +2283,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Weighted Crunch",
@@ -1837,7 +2294,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Cable Crunch",
@@ -1846,7 +2304,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Machine Crunch",
@@ -1856,7 +2315,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1875,7 +2335,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Side Bend",
@@ -1885,7 +2346,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Cable Oblique Crunch",
@@ -1895,7 +2357,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Band Roundhouse Elbow",
@@ -1905,12 +2368,367 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      }
     ]
-   }
+   },
+   "home": [
+    {
+     "slot": 1,
+     "key": "Back & Biceps|home|1|One-Arm Kettlebell Row",
+     "label": "One-Arm Kettlebell Row",
+     "kind": "main",
+     "anchor": true,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "One-Arm Kettlebell Row",
+       "wger_names": [
+        "One-Arm Kettlebell Row"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "Knee and hand on the bench, 16 kg (20 kg once bought). 1 s squeeze at the top. Reps per arm."
+      },
+      "2": {
+       "label": "One-Arm Kettlebell Row",
+       "wger_names": [
+        "One-Arm Kettlebell Row"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "Knee and hand on the bench, 16 kg (20 kg once bought). 1 s squeeze at the top. Reps per arm."
+      },
+      "3": {
+       "label": "One-Arm Kettlebell Row",
+       "wger_names": [
+        "One-Arm Kettlebell Row"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Knee and hand on the bench, 16 kg (20 kg once bought). 1 s squeeze at the top. Reps per arm."
+      },
+      "4": {
+       "label": "One-Arm Kettlebell Row",
+       "wger_names": [
+        "One-Arm Kettlebell Row"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Knee and hand on the bench, 16 kg (20 kg once bought). 1 s squeeze at the top. Reps per arm."
+      }
+     }
+    },
+    {
+     "slot": 2,
+     "key": "Back & Biceps|home|2|Double Kettlebell Bent-Over Row",
+     "label": "Double Kettlebell Bent-Over Row",
+     "kind": "main",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Double Kettlebell Bent-Over Row",
+       "wger_names": [
+        "Double Kettlebell Bent-Over Row"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "2x16 kg, 1 s pause at the top. With bands: kneeling band pulldown (Swap)."
+      },
+      "2": {
+       "label": "Double Kettlebell Bent-Over Row",
+       "wger_names": [
+        "Double Kettlebell Bent-Over Row"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "2x16 kg, 1 s pause at the top. With bands: kneeling band pulldown (Swap)."
+      },
+      "3": {
+       "label": "Double Kettlebell Bent-Over Row",
+       "wger_names": [
+        "Double Kettlebell Bent-Over Row"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "2x16 kg, 1 s pause at the top. With bands: kneeling band pulldown (Swap)."
+      },
+      "4": {
+       "label": "Double Kettlebell Bent-Over Row",
+       "wger_names": [
+        "Double Kettlebell Bent-Over Row"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "2x16 kg, 1 s pause at the top. With bands: kneeling band pulldown (Swap)."
+      }
+     }
+    },
+    {
+     "slot": 3,
+     "key": "Back & Biceps|home|3|Alternating Kettlebell Curl",
+     "label": "Alternating Kettlebell Curl",
+     "kind": "main",
+     "anchor": true,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Alternating Kettlebell Curl",
+       "wger_names": [
+        "Alternating Kettlebell Curl"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "One 12 kg bell, switch hands; 16 kg when 12 passes the top of the range. Reps per arm."
+      },
+      "2": {
+       "label": "Alternating Kettlebell Curl",
+       "wger_names": [
+        "Alternating Kettlebell Curl"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "One 12 kg bell, switch hands; 16 kg when 12 passes the top of the range. Reps per arm."
+      },
+      "3": {
+       "label": "Alternating Kettlebell Curl",
+       "wger_names": [
+        "Alternating Kettlebell Curl"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "One 12 kg bell, switch hands; 16 kg when 12 passes the top of the range. Reps per arm."
+      },
+      "4": {
+       "label": "Alternating Kettlebell Curl",
+       "wger_names": [
+        "Alternating Kettlebell Curl"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "One 12 kg bell, switch hands; 16 kg when 12 passes the top of the range. Reps per arm."
+      }
+     }
+    },
+    {
+     "slot": 4,
+     "key": "Back & Biceps|home|4|Kettlebell Concentration Curl",
+     "label": "Kettlebell Concentration Curl",
+     "kind": "main",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Kettlebell Concentration Curl",
+       "wger_names": [
+        "Kettlebell Concentration Curl"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "Seated on the bench, 8-12 kg. Reps per arm."
+      },
+      "2": {
+       "label": "Kettlebell Concentration Curl",
+       "wger_names": [
+        "Kettlebell Concentration Curl"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "Seated on the bench, 8-12 kg. Reps per arm."
+      },
+      "3": {
+       "label": "Kettlebell Concentration Curl",
+       "wger_names": [
+        "Kettlebell Concentration Curl"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Seated on the bench, 8-12 kg. Reps per arm."
+      },
+      "4": {
+       "label": "Kettlebell Concentration Curl",
+       "wger_names": [
+        "Kettlebell Concentration Curl"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Seated on the bench, 8-12 kg. Reps per arm."
+      }
+     }
+    },
+    {
+     "slot": 5,
+     "key": "Back & Biceps|home|Abs: lower",
+     "label": "Abs: lower",
+     "kind": "abs",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Hip Thrust",
+       "wger_names": [
+        "Reverse crunch",
+        "Crunches With Legs Up"
+       ],
+       "lo": 20,
+       "hi": 30,
+       "unit": "reps",
+       "note": ""
+      },
+      "2": {
+       "label": "Lying Leg Raise",
+       "wger_names": [
+        "Lying Leg Raise"
+       ],
+       "lo": 15,
+       "hi": 19,
+       "unit": "reps",
+       "note": "On the bench, hold the bench behind your head."
+      },
+      "3": {
+       "label": "Weighted Hip Thrust (KB between feet)",
+       "wger_names": [
+        "Weighted Hip Thrust (KB between feet)"
+       ],
+       "lo": 10,
+       "hi": 14,
+       "unit": "reps",
+       "note": "4-8 kg."
+      },
+      "4": {
+       "label": "Bench Reverse Crunch (KB between feet)",
+       "wger_names": [
+        "Bench Reverse Crunch (KB between feet)"
+       ],
+       "lo": 6,
+       "hi": 9,
+       "unit": "reps",
+       "note": "On the bench, 8 kg."
+      }
+     }
+    },
+    {
+     "slot": 6,
+     "key": "Back & Biceps|home|Abs: crunch",
+     "label": "Abs: crunch",
+     "kind": "abs",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Crunch",
+       "wger_names": [
+        "Crunches"
+       ],
+       "lo": 20,
+       "hi": 30,
+       "unit": "reps",
+       "note": ""
+      },
+      "2": {
+       "label": "Kettlebell Weighted Crunch",
+       "wger_names": [
+        "Kettlebell Weighted Crunch"
+       ],
+       "lo": 15,
+       "hi": 19,
+       "unit": "reps",
+       "note": "12-16 kg on the chest."
+      },
+      "3": {
+       "label": "Kettlebell Weighted Crunch",
+       "wger_names": [
+        "Kettlebell Weighted Crunch"
+       ],
+       "lo": 10,
+       "hi": 14,
+       "unit": "reps",
+       "note": "16 kg on the chest; with bands, kneeling band crunch (Swap)."
+      },
+      "4": {
+       "label": "Kettlebell Weighted Crunch",
+       "wger_names": [
+        "Kettlebell Weighted Crunch"
+       ],
+       "lo": 6,
+       "hi": 9,
+       "unit": "reps",
+       "note": "16 kg held at arm's length above the chest."
+      }
+     }
+    },
+    {
+     "slot": 7,
+     "key": "Back & Biceps|home|Abs: obliques",
+     "label": "Abs: obliques",
+     "kind": "abs",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Oblique Crunch",
+       "wger_names": [
+        "Side Crunch"
+       ],
+       "lo": 20,
+       "hi": 30,
+       "unit": "reps",
+       "note": ""
+      },
+      "2": {
+       "label": "Kettlebell Side Bend",
+       "wger_names": [
+        "Kettlebell Side Bend"
+       ],
+       "lo": 15,
+       "hi": 19,
+       "unit": "reps",
+       "note": "16 kg."
+      },
+      "3": {
+       "label": "Kettlebell Side Bend",
+       "wger_names": [
+        "Kettlebell Side Bend"
+       ],
+       "lo": 10,
+       "hi": 14,
+       "unit": "reps",
+       "note": "16 kg, 2 s pause at the bottom; with bands, band side crunch (Swap)."
+      },
+      "4": {
+       "label": "Band Roundhouse Elbow",
+       "wger_names": [
+        "Standing Side Crunches",
+        "Side Crunch"
+       ],
+       "lo": 6,
+       "hi": 9,
+       "unit": "reps",
+       "note": ""
+      }
+     }
+    }
+   ]
   },
   {
    "order": 3,
@@ -1932,7 +2750,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Shoulder Press",
@@ -1941,7 +2760,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Dumbbell Shoulder Press",
@@ -1950,7 +2770,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Dumbbell Shoulder Press",
@@ -1959,7 +2780,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -1978,7 +2800,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Lateral Raise",
@@ -1987,7 +2810,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Dumbbell Lateral Raise",
@@ -1996,7 +2820,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Dumbbell Lateral Raise",
@@ -2005,7 +2830,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2024,7 +2850,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "High Cable Rear Delt Fly",
@@ -2033,7 +2860,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "High Cable Rear Delt Fly",
@@ -2042,7 +2870,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "High Cable Rear Delt Fly",
@@ -2051,7 +2880,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2070,7 +2900,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Shrug",
@@ -2079,7 +2910,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Dumbbell Shrug",
@@ -2088,7 +2920,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Dumbbell Shrug",
@@ -2097,7 +2930,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2117,7 +2951,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 25,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Seated Calf Raise",
@@ -2127,7 +2962,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 20,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Seated Calf Raise",
@@ -2137,7 +2973,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Seated Calf Raise",
@@ -2147,7 +2984,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2167,7 +3005,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 25,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Leg Press Calf Raise",
@@ -2177,7 +3016,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 20,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Leg Press Calf Raise",
@@ -2187,7 +3027,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Leg Press Calf Raise",
@@ -2197,7 +3038,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      }
@@ -2218,7 +3060,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Shoulder Press",
@@ -2227,7 +3070,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Dumbbell Shoulder Press",
@@ -2236,7 +3080,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Dumbbell Shoulder Press",
@@ -2245,7 +3090,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2264,7 +3110,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "One-Arm Cable Lateral Raise",
@@ -2273,7 +3120,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "One-Arm Cable Lateral Raise",
@@ -2282,7 +3130,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "One-Arm Cable Lateral Raise",
@@ -2291,7 +3140,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2310,7 +3160,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Bent-Over Lateral Raise",
@@ -2319,7 +3170,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Bent-Over Lateral Raise",
@@ -2328,7 +3180,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Bent-Over Lateral Raise",
@@ -2337,7 +3190,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2356,7 +3210,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Barbell Shrug",
@@ -2365,7 +3220,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Barbell Shrug",
@@ -2374,7 +3230,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Barbell Shrug",
@@ -2383,7 +3240,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2403,7 +3261,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 25,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Seated Calf Raise",
@@ -2413,7 +3272,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 20,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Seated Calf Raise",
@@ -2423,7 +3283,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Seated Calf Raise",
@@ -2433,7 +3294,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2453,7 +3315,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 25,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Leg Press Calf Raise",
@@ -2463,7 +3326,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 20,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Leg Press Calf Raise",
@@ -2473,7 +3337,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Leg Press Calf Raise",
@@ -2483,7 +3348,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      }
@@ -2504,7 +3370,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Shoulder Press",
@@ -2513,7 +3380,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Dumbbell Shoulder Press",
@@ -2522,7 +3390,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Dumbbell Shoulder Press",
@@ -2531,7 +3400,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2550,7 +3420,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Lateral Raise",
@@ -2559,7 +3430,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Dumbbell Lateral Raise",
@@ -2568,7 +3440,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Dumbbell Lateral Raise",
@@ -2577,7 +3450,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2596,7 +3470,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Bent-Over Lateral Raise",
@@ -2605,7 +3480,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Bent-Over Lateral Raise",
@@ -2614,7 +3490,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Bent-Over Lateral Raise",
@@ -2623,7 +3500,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2642,7 +3520,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Dumbbell Shrug",
@@ -2651,7 +3530,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Dumbbell Shrug",
@@ -2660,7 +3540,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Dumbbell Shrug",
@@ -2669,7 +3550,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2689,7 +3571,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 25,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Seated Calf Raise",
@@ -2699,7 +3582,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 20,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Seated Calf Raise",
@@ -2709,7 +3593,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Seated Calf Raise",
@@ -2719,7 +3604,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2739,7 +3625,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 25,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Leg Press Calf Raise",
@@ -2749,7 +3636,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 20,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Leg Press Calf Raise",
@@ -2759,7 +3647,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Leg Press Calf Raise",
@@ -2769,12 +3658,315 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      }
     ]
-   }
+   },
+   "home": [
+    {
+     "slot": 1,
+     "key": "Shoulders & Traps|home|1|Double Kettlebell Press",
+     "label": "Double Kettlebell Press",
+     "kind": "main",
+     "anchor": true,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Double Kettlebell Press",
+       "wger_names": [
+        "Double Kettlebell Press"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "2x16 kg. Can't reach the minimum: single-arm press with 12 kg, reps per arm."
+      },
+      "2": {
+       "label": "Double Kettlebell Press",
+       "wger_names": [
+        "Double Kettlebell Press"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "2x16 kg. Can't reach the minimum: single-arm press with 12 kg, reps per arm."
+      },
+      "3": {
+       "label": "Double Kettlebell Press",
+       "wger_names": [
+        "Double Kettlebell Press"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "2x16 kg. Can't reach the minimum: single-arm press with 12 kg, reps per arm."
+      },
+      "4": {
+       "label": "Double Kettlebell Press",
+       "wger_names": [
+        "Double Kettlebell Press"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "2x16 kg. Can't reach the minimum: single-arm press with 12 kg, reps per arm."
+      }
+     }
+    },
+    {
+     "slot": 2,
+     "key": "Shoulders & Traps|home|2|Kettlebell Lateral Raise",
+     "label": "Kettlebell Lateral Raise",
+     "kind": "main",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Kettlebell Lateral Raise",
+       "wger_names": [
+        "Kettlebell Lateral Raise"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "8 kg each side in turn, or 8 + 4 kg; 4 kg for the drop set."
+      },
+      "2": {
+       "label": "Kettlebell Lateral Raise",
+       "wger_names": [
+        "Kettlebell Lateral Raise"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "8 kg each side in turn, or 8 + 4 kg; 4 kg for the drop set."
+      },
+      "3": {
+       "label": "Kettlebell Lateral Raise",
+       "wger_names": [
+        "Kettlebell Lateral Raise"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "8 kg each side in turn, or 8 + 4 kg; 4 kg for the drop set."
+      },
+      "4": {
+       "label": "Kettlebell Lateral Raise",
+       "wger_names": [
+        "Kettlebell Lateral Raise"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "8 kg each side in turn, or 8 + 4 kg; 4 kg for the drop set."
+      }
+     }
+    },
+    {
+     "slot": 3,
+     "key": "Shoulders & Traps|home|3|Prone Rear-Delt Raise",
+     "label": "Prone Rear-Delt Raise",
+     "kind": "main",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Prone Rear-Delt Raise",
+       "wger_names": [
+        "Prone Rear-Delt Raise"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "Face down on the bench, 4-8 kg. With bands: face pull (Swap)."
+      },
+      "2": {
+       "label": "Prone Rear-Delt Raise",
+       "wger_names": [
+        "Prone Rear-Delt Raise"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "Face down on the bench, 4-8 kg. With bands: face pull (Swap)."
+      },
+      "3": {
+       "label": "Prone Rear-Delt Raise",
+       "wger_names": [
+        "Prone Rear-Delt Raise"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Face down on the bench, 4-8 kg. With bands: face pull (Swap)."
+      },
+      "4": {
+       "label": "Prone Rear-Delt Raise",
+       "wger_names": [
+        "Prone Rear-Delt Raise"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Face down on the bench, 4-8 kg. With bands: face pull (Swap)."
+      }
+     }
+    },
+    {
+     "slot": 4,
+     "key": "Shoulders & Traps|home|4|Double Kettlebell Shrug",
+     "label": "Double Kettlebell Shrug",
+     "kind": "main",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Double Kettlebell Shrug",
+       "wger_names": [
+        "Double Kettlebell Shrug"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "2x16 kg, 2 s hold at the top. Finish with a 30-40 m farmer carry."
+      },
+      "2": {
+       "label": "Double Kettlebell Shrug",
+       "wger_names": [
+        "Double Kettlebell Shrug"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "2x16 kg, 2 s hold at the top. Finish with a 30-40 m farmer carry."
+      },
+      "3": {
+       "label": "Double Kettlebell Shrug",
+       "wger_names": [
+        "Double Kettlebell Shrug"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "2x16 kg, 2 s hold at the top. Finish with a 30-40 m farmer carry."
+      },
+      "4": {
+       "label": "Double Kettlebell Shrug",
+       "wger_names": [
+        "Double Kettlebell Shrug"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "2x16 kg, 2 s hold at the top. Finish with a 30-40 m farmer carry."
+      }
+     }
+    },
+    {
+     "slot": 5,
+     "key": "Shoulders & Traps|home|5|Seated Kettlebell Calf Raise",
+     "label": "Seated Kettlebell Calf Raise",
+     "kind": "calf",
+     "anchor": false,
+     "sets": 4,
+     "weeks": {
+      "1": {
+       "label": "Seated Kettlebell Calf Raise",
+       "wger_names": [
+        "Seated Kettlebell Calf Raise"
+       ],
+       "lo": 25,
+       "hi": 30,
+       "unit": "reps",
+       "note": "On the bench, 2x16 kg on the knees, balls of feet on the step."
+      },
+      "2": {
+       "label": "Seated Kettlebell Calf Raise",
+       "wger_names": [
+        "Seated Kettlebell Calf Raise"
+       ],
+       "lo": 15,
+       "hi": 20,
+       "unit": "reps",
+       "note": "On the bench, 2x16 kg on the knees, balls of feet on the step."
+      },
+      "3": {
+       "label": "Seated Kettlebell Calf Raise",
+       "wger_names": [
+        "Seated Kettlebell Calf Raise"
+       ],
+       "lo": 10,
+       "hi": 14,
+       "unit": "reps",
+       "note": "On the bench, 2x16 kg on the knees, balls of feet on the step."
+      },
+      "4": {
+       "label": "Seated Kettlebell Calf Raise",
+       "wger_names": [
+        "Seated Kettlebell Calf Raise"
+       ],
+       "lo": 6,
+       "hi": 9,
+       "unit": "reps",
+       "note": "On the bench, 2x16 kg on the knees, balls of feet on the step."
+      }
+     }
+    },
+    {
+     "slot": 6,
+     "key": "Shoulders & Traps|home|6|Single-Leg Calf Raise",
+     "label": "Single-Leg Calf Raise",
+     "kind": "calf",
+     "anchor": false,
+     "sets": 4,
+     "weeks": {
+      "1": {
+       "label": "Single-Leg Calf Raise",
+       "wger_names": [
+        "Single-Leg Calf Raise"
+       ],
+       "lo": 25,
+       "hi": 30,
+       "unit": "reps",
+       "note": "On the step holding 16 kg, full stretch at the bottom. Reps per leg."
+      },
+      "2": {
+       "label": "Single-Leg Calf Raise",
+       "wger_names": [
+        "Single-Leg Calf Raise"
+       ],
+       "lo": 15,
+       "hi": 20,
+       "unit": "reps",
+       "note": "On the step holding 16 kg, full stretch at the bottom. Reps per leg."
+      },
+      "3": {
+       "label": "Single-Leg Calf Raise",
+       "wger_names": [
+        "Single-Leg Calf Raise"
+       ],
+       "lo": 10,
+       "hi": 14,
+       "unit": "reps",
+       "note": "On the step holding 16 kg, full stretch at the bottom. Reps per leg."
+      },
+      "4": {
+       "label": "Single-Leg Calf Raise",
+       "wger_names": [
+        "Single-Leg Calf Raise"
+       ],
+       "lo": 6,
+       "hi": 9,
+       "unit": "reps",
+       "note": "On the step holding 16 kg, full stretch at the bottom. Reps per leg."
+      }
+     }
+    }
+   ]
   },
   {
    "order": 4,
@@ -2796,7 +3988,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Squat",
@@ -2805,7 +3998,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Squat",
@@ -2814,7 +4008,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Squat",
@@ -2823,7 +4018,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2843,7 +4039,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Romanian Deadlift",
@@ -2853,7 +4050,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Romanian Deadlift",
@@ -2863,7 +4061,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Romanian Deadlift",
@@ -2873,7 +4072,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2893,7 +4093,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "One-Leg Leg Press",
@@ -2903,7 +4104,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "One-Leg Leg Press",
@@ -2913,7 +4115,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "One-Leg Leg Press",
@@ -2923,7 +4126,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2942,7 +4146,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Lying Leg Curl",
@@ -2951,7 +4156,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Lying Leg Curl",
@@ -2960,7 +4166,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Lying Leg Curl",
@@ -2969,7 +4176,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -2989,7 +4197,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Hanging Leg Raise",
@@ -2999,7 +4208,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Weighted Hip Thrust (DB between feet)",
@@ -3009,7 +4219,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Smith Machine Hip Thrust",
@@ -3019,7 +4230,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -3038,7 +4250,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Weighted Crunch",
@@ -3048,7 +4261,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Cable Crunch",
@@ -3057,7 +4271,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Machine Crunch",
@@ -3067,7 +4282,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -3087,7 +4303,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 60,
         "hi": null,
-        "unit": "s"
+        "unit": "s",
+        "note": ""
        },
        "2": {
         "label": "Side Plank",
@@ -3096,7 +4313,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 60,
         "hi": null,
-        "unit": "s"
+        "unit": "s",
+        "note": ""
        },
        "3": {
         "label": "Cable Woodchopper",
@@ -3105,7 +4323,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Plank",
@@ -3115,7 +4334,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 75,
         "hi": null,
-        "unit": "s"
+        "unit": "s",
+        "note": ""
        }
       }
      }
@@ -3136,7 +4356,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Squat",
@@ -3145,7 +4366,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Squat",
@@ -3154,7 +4376,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Squat",
@@ -3163,7 +4386,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -3183,7 +4407,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Romanian Deadlift",
@@ -3193,7 +4418,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Romanian Deadlift",
@@ -3203,7 +4429,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Romanian Deadlift",
@@ -3213,7 +4440,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -3232,7 +4460,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Front Squat",
@@ -3241,7 +4470,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Front Squat",
@@ -3250,7 +4480,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Front Squat",
@@ -3259,7 +4490,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -3278,7 +4510,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Seated Leg Curl",
@@ -3287,7 +4520,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Seated Leg Curl",
@@ -3296,7 +4530,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Seated Leg Curl",
@@ -3305,7 +4540,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -3325,7 +4561,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Hanging Leg Raise",
@@ -3335,7 +4572,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Weighted Hip Thrust (DB between feet)",
@@ -3345,7 +4583,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Smith Machine Hip Thrust",
@@ -3355,7 +4594,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -3374,7 +4614,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Weighted Crunch",
@@ -3384,7 +4625,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Cable Crunch",
@@ -3393,7 +4635,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Machine Crunch",
@@ -3403,7 +4646,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -3423,7 +4667,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 75,
         "hi": null,
-        "unit": "s"
+        "unit": "s",
+        "note": ""
        },
        "2": {
         "label": "Side Plank",
@@ -3432,7 +4677,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 75,
         "hi": null,
-        "unit": "s"
+        "unit": "s",
+        "note": ""
        },
        "3": {
         "label": "Cable Woodchopper",
@@ -3441,7 +4687,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Plank",
@@ -3451,7 +4698,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 90,
         "hi": null,
-        "unit": "s"
+        "unit": "s",
+        "note": ""
        }
       }
      }
@@ -3472,7 +4720,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Squat",
@@ -3481,7 +4730,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Squat",
@@ -3490,7 +4740,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Squat",
@@ -3499,7 +4750,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -3519,7 +4771,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Romanian Deadlift",
@@ -3529,7 +4782,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Romanian Deadlift",
@@ -3539,7 +4793,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Romanian Deadlift",
@@ -3549,7 +4804,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -3568,7 +4824,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Leg Press",
@@ -3577,7 +4834,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Leg Press",
@@ -3586,7 +4844,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Leg Press",
@@ -3595,7 +4854,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -3614,7 +4874,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 12,
         "hi": 15,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Lying Leg Curl",
@@ -3623,7 +4884,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 9,
         "hi": 11,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Lying Leg Curl",
@@ -3632,7 +4894,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 8,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Lying Leg Curl",
@@ -3641,7 +4904,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 3,
         "hi": 5,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -3661,7 +4925,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Hanging Leg Raise",
@@ -3671,7 +4936,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Weighted Hip Thrust (DB between feet)",
@@ -3681,7 +4947,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Smith Machine Hip Thrust",
@@ -3691,7 +4958,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -3710,7 +4978,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 20,
         "hi": 30,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "2": {
         "label": "Weighted Crunch",
@@ -3720,7 +4989,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 15,
         "hi": 19,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "3": {
         "label": "Cable Crunch",
@@ -3729,7 +4999,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Machine Crunch",
@@ -3739,7 +5010,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 6,
         "hi": 9,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        }
       }
      },
@@ -3759,7 +5031,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 90,
         "hi": null,
-        "unit": "s"
+        "unit": "s",
+        "note": ""
        },
        "2": {
         "label": "Side Plank",
@@ -3768,7 +5041,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 90,
         "hi": null,
-        "unit": "s"
+        "unit": "s",
+        "note": ""
        },
        "3": {
         "label": "Cable Woodchopper",
@@ -3777,7 +5051,8 @@ window.STS_PROGRAM = {
         ],
         "lo": 10,
         "hi": 14,
-        "unit": "reps"
+        "unit": "reps",
+        "note": ""
        },
        "4": {
         "label": "Plank",
@@ -3787,12 +5062,368 @@ window.STS_PROGRAM = {
         ],
         "lo": 105,
         "hi": null,
-        "unit": "s"
+        "unit": "s",
+        "note": ""
        }
       }
      }
     ]
-   }
+   },
+   "home": [
+    {
+     "slot": 1,
+     "key": "Legs|home|1|Double Kettlebell Front Squat",
+     "label": "Double Kettlebell Front Squat",
+     "kind": "main",
+     "anchor": true,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Double Kettlebell Front Squat",
+       "wger_names": [
+        "Double Kettlebell Front Squat"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "Weeks 1-2: 2x16 kg in the rack position. Weeks 3-4: rear foot on the bench, 2x16 at your sides, reps per leg."
+      },
+      "2": {
+       "label": "Double Kettlebell Front Squat",
+       "wger_names": [
+        "Double Kettlebell Front Squat"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "Weeks 1-2: 2x16 kg in the rack position. Weeks 3-4: rear foot on the bench, 2x16 at your sides, reps per leg."
+      },
+      "3": {
+       "label": "Bulgarian Split Squat",
+       "wger_names": [
+        "Bulgarian Split Squat"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Weeks 1-2: 2x16 kg in the rack position. Weeks 3-4: rear foot on the bench, 2x16 at your sides, reps per leg."
+      },
+      "4": {
+       "label": "Bulgarian Split Squat",
+       "wger_names": [
+        "Bulgarian Split Squat"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Weeks 1-2: 2x16 kg in the rack position. Weeks 3-4: rear foot on the bench, 2x16 at your sides, reps per leg."
+      }
+     }
+    },
+    {
+     "slot": 2,
+     "key": "Legs|home|2|Double Kettlebell Romanian Deadlift",
+     "label": "Double Kettlebell Romanian Deadlift",
+     "kind": "main",
+     "anchor": true,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Double Kettlebell Romanian Deadlift",
+       "wger_names": [
+        "Double Kettlebell Romanian Deadlift"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "Weeks 1-2: 2x16 kg. Weeks 3-4: one or two 16s, reps per leg."
+      },
+      "2": {
+       "label": "Double Kettlebell Romanian Deadlift",
+       "wger_names": [
+        "Double Kettlebell Romanian Deadlift"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "Weeks 1-2: 2x16 kg. Weeks 3-4: one or two 16s, reps per leg."
+      },
+      "3": {
+       "label": "Single-Leg Romanian Deadlift",
+       "wger_names": [
+        "Single-Leg Romanian Deadlift"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Weeks 1-2: 2x16 kg. Weeks 3-4: one or two 16s, reps per leg."
+      },
+      "4": {
+       "label": "Single-Leg Romanian Deadlift",
+       "wger_names": [
+        "Single-Leg Romanian Deadlift"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Weeks 1-2: 2x16 kg. Weeks 3-4: one or two 16s, reps per leg."
+      }
+     }
+    },
+    {
+     "slot": 3,
+     "key": "Legs|home|3|Kettlebell Step-Up",
+     "label": "Kettlebell Step-Up",
+     "kind": "main",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Kettlebell Step-Up",
+       "wger_names": [
+        "Kettlebell Step-Up"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "Onto the bench, 2x16 kg, reps per leg."
+      },
+      "2": {
+       "label": "Kettlebell Step-Up",
+       "wger_names": [
+        "Kettlebell Step-Up"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "Onto the bench, 2x16 kg, reps per leg."
+      },
+      "3": {
+       "label": "Kettlebell Step-Up",
+       "wger_names": [
+        "Kettlebell Step-Up"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Onto the bench, 2x16 kg, reps per leg."
+      },
+      "4": {
+       "label": "Kettlebell Step-Up",
+       "wger_names": [
+        "Kettlebell Step-Up"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Onto the bench, 2x16 kg, reps per leg."
+      }
+     }
+    },
+    {
+     "slot": 4,
+     "key": "Legs|home|4|Slider Hamstring Curl",
+     "label": "Slider Hamstring Curl",
+     "kind": "main",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Slider Hamstring Curl",
+       "wger_names": [
+        "Slider Hamstring Curl"
+       ],
+       "lo": 12,
+       "hi": 15,
+       "unit": "reps",
+       "note": "Towel on a smooth floor. Past 10 single-leg reps: Nordic curl with feet under the sofa (Swap)."
+      },
+      "2": {
+       "label": "Slider Hamstring Curl",
+       "wger_names": [
+        "Slider Hamstring Curl"
+       ],
+       "lo": 9,
+       "hi": 11,
+       "unit": "reps",
+       "note": "Towel on a smooth floor. Past 10 single-leg reps: Nordic curl with feet under the sofa (Swap)."
+      },
+      "3": {
+       "label": "Single-Leg Slider Hamstring Curl",
+       "wger_names": [
+        "Single-Leg Slider Hamstring Curl"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Towel on a smooth floor. Past 10 single-leg reps: Nordic curl with feet under the sofa (Swap)."
+      },
+      "4": {
+       "label": "Single-Leg Slider Hamstring Curl",
+       "wger_names": [
+        "Single-Leg Slider Hamstring Curl"
+       ],
+       "lo": 6,
+       "hi": 10,
+       "unit": "reps",
+       "note": "Towel on a smooth floor. Past 10 single-leg reps: Nordic curl with feet under the sofa (Swap)."
+      }
+     }
+    },
+    {
+     "slot": 5,
+     "key": "Legs|home|Abs: lower",
+     "label": "Abs: lower",
+     "kind": "abs",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Hip Thrust",
+       "wger_names": [
+        "Reverse crunch",
+        "Crunches With Legs Up"
+       ],
+       "lo": 20,
+       "hi": 30,
+       "unit": "reps",
+       "note": ""
+      },
+      "2": {
+       "label": "Lying Leg Raise",
+       "wger_names": [
+        "Lying Leg Raise"
+       ],
+       "lo": 15,
+       "hi": 19,
+       "unit": "reps",
+       "note": "On the bench, hold the bench behind your head."
+      },
+      "3": {
+       "label": "Weighted Hip Thrust (KB between feet)",
+       "wger_names": [
+        "Weighted Hip Thrust (KB between feet)"
+       ],
+       "lo": 10,
+       "hi": 14,
+       "unit": "reps",
+       "note": "4-8 kg."
+      },
+      "4": {
+       "label": "Bench Reverse Crunch (KB between feet)",
+       "wger_names": [
+        "Bench Reverse Crunch (KB between feet)"
+       ],
+       "lo": 6,
+       "hi": 9,
+       "unit": "reps",
+       "note": "On the bench, 8 kg."
+      }
+     }
+    },
+    {
+     "slot": 6,
+     "key": "Legs|home|Abs: crunch",
+     "label": "Abs: crunch",
+     "kind": "abs",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Crunch",
+       "wger_names": [
+        "Crunches"
+       ],
+       "lo": 20,
+       "hi": 30,
+       "unit": "reps",
+       "note": ""
+      },
+      "2": {
+       "label": "Kettlebell Weighted Crunch",
+       "wger_names": [
+        "Kettlebell Weighted Crunch"
+       ],
+       "lo": 15,
+       "hi": 19,
+       "unit": "reps",
+       "note": "12-16 kg on the chest."
+      },
+      "3": {
+       "label": "Kettlebell Weighted Crunch",
+       "wger_names": [
+        "Kettlebell Weighted Crunch"
+       ],
+       "lo": 10,
+       "hi": 14,
+       "unit": "reps",
+       "note": "16 kg on the chest; with bands, kneeling band crunch (Swap)."
+      },
+      "4": {
+       "label": "Kettlebell Weighted Crunch",
+       "wger_names": [
+        "Kettlebell Weighted Crunch"
+       ],
+       "lo": 6,
+       "hi": 9,
+       "unit": "reps",
+       "note": "16 kg held at arm's length above the chest."
+      }
+     }
+    },
+    {
+     "slot": 7,
+     "key": "Legs|home|Abs: plank",
+     "label": "Abs: plank",
+     "kind": "abs",
+     "anchor": false,
+     "sets": 3,
+     "weeks": {
+      "1": {
+       "label": "Plank",
+       "wger_names": [
+        "Plank",
+        "Front Plank"
+       ],
+       "lo": 60,
+       "hi": null,
+       "unit": "s",
+       "note": ""
+      },
+      "2": {
+       "label": "Side Plank",
+       "wger_names": [
+        "Side Plank"
+       ],
+       "lo": 60,
+       "hi": null,
+       "unit": "s",
+       "note": ""
+      },
+      "3": {
+       "label": "Kettlebell Woodchop",
+       "wger_names": [
+        "Kettlebell Woodchop"
+       ],
+       "lo": 10,
+       "hi": 14,
+       "unit": "reps",
+       "note": "8-12 kg held by the horns; with bands, band woodchop (Swap)."
+      },
+      "4": {
+       "label": "Plank",
+       "wger_names": [
+        "Plank",
+        "Front Plank"
+       ],
+       "lo": 75,
+       "hi": null,
+       "unit": "s",
+       "note": ""
+      }
+     }
+    }
+   ]
   }
  ]
 };

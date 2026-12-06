@@ -1,5 +1,5 @@
 // Offline cache for the tracker. Bump VERSION when files change.
-var VERSION = "sts-v1";
+var VERSION = "sts-v2";
 var FILES = ["./", "index.html", "style.css", "app.js", "program.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));

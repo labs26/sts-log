@@ -111,3 +111,7 @@ td.num, th.num { text-align: right; }
 .pair { display: grid; grid-template-columns: 1fr 1.4fr; gap: 10px; }
 .pair select { padding-right: 4px; font-size: .95rem; }
 @media (max-width: 360px) { .pair { grid-template-columns: 1fr; } }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.seg button { border: 0; border-radius: 0; background: transparent; color: var(--muted); min-width: 64px; }
+.seg button.on { background: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.note { line-height: 1.35; }

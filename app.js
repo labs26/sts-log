@@ -15,7 +15,7 @@
     try { var t = "__t"; localStorage.setItem(t, t); localStorage.removeItem(t); return localStorage; }
     catch (e) { var mem = {}; return { getItem: function (k) { return mem[k] || null; }, setItem: function (k, v) { mem[k] = v; }, removeItem: function (k) { delete mem[k]; }, memory: true }; }
   })();
-  function blank() { return { v: 1, settings: { start: null, unit: "kg", rest: P.rest_seconds || 90, lastExportAt: null }, sessions: [], draft: null, swaps: {} }; }
+  function blank() { return { v: 1, settings: { start: null, unit: "kg", rest: P.rest_seconds || 90, lastExportAt: null, mode: "gym" }, sessions: [], draft: null, swaps: {} }; }
   function load() {
     try { var s = JSON.parse(store.getItem(KEY)); if (s && s.v === 1) { var b = blank(); s.settings = Object.assign(b.settings, s.settings || {}); s.swaps = s.swaps || {}; s.sessions = s.sessions || []; return s; } }
     catch (e) { /* fall through */ }
@@ -90,11 +90,15 @@
   // ------------------------------------------------------------------ draft lifecycle
   function newDraft(order, dateStr) {
     var pos = position(dateStr);
-    return buildDraft(order, pos.phase, pos.week, dateStr);
+    return buildDraft(order, pos.phase, pos.week, dateStr, null, S.settings.mode);
   }
-  function buildDraft(order, phase, week, dateStr, uuidKeep) {
+  function specsFor(day, phase, mode) { return mode === "home" ? day.home : day.phases[phase]; }
+  function modeOf(s) { return s.mode === "home" ? "home" : "gym"; }
+  function techText(week, mode) { return mode === "home" ? P.home_technique_text[week] : P.technique_text[P.technique[week]]; }
+  function buildDraft(order, phase, week, dateStr, uuidKeep, mode) {
     var day = dayByOrder(order);
-    var exs = day.phases[phase].map(function (spec) {
+    mode = mode === "home" ? "home" : "gym";
+    var exs = specsFor(day, phase, mode).map(function (spec) {
       var wk = spec.weeks[week];
       var swapKey = spec.key + "|" + wk.label;
       var name = S.swaps[swapKey] || wk.label;
@@ -105,15 +109,24 @@
         sets.push({ w: prev ? prev.w : null, r: null, done: false });
       }
       return { key: spec.key, planned: wk.label, name: name, wger_names: name === wk.label ? wk.wger_names : [name], kind: spec.kind,
-        anchor: spec.anchor, unit: wk.unit, lo: wk.lo, hi: wk.hi, sets: sets, skipped: false };
+        anchor: spec.anchor, unit: wk.unit, lo: wk.lo, hi: wk.hi, note: wk.note || "", sets: sets, skipped: false };
     });
     var now = new Date();
     return { uuid: uuidKeep || uuid(), date: dateStr, time_start: hhmm(now), time_end: null, phase: phase, week: week,
-      day: day.name, day_order: order, weight_unit: S.settings.unit, notes: "", impression: null, exercises: exs, created_at: now.toISOString() };
+      day: day.name, day_order: order, mode: mode, weight_unit: S.settings.unit, notes: "", impression: null, exercises: exs, created_at: now.toISOString() };
   }
   function startSession(order) {
     if (S.draft) { confirmBox("You have an unfinished " + S.draft.day + " session.", "Discard it and start " + dayByOrder(order).name + "?", "Discard and start", function () { S.draft = newDraft(order, today()); save(); go("#/session"); }); return; }
     S.draft = newDraft(order, today()); save(); go("#/session");
+  }
+  function rebuildDraft(phase, week, mode) {
+    var keep = S.draft;
+    var nd = buildDraft(keep.day_order, phase, week, keep.date, keep.uuid, mode);
+    nd.time_start = keep.time_start; nd.notes = keep.notes; nd.impression = keep.impression; nd.created_at = keep.created_at;
+    var ticked = keep.exercises.some(function (e) { return e.sets.some(function (x) { return x.done; }); });
+    var apply = function () { S.draft = nd; save(); render(); };
+    if (ticked) confirmBox(mode !== modeOf(keep) ? "Switch to " + (mode === "home" ? "home" : "gym") + "?" : "Change programme week?", "The exercise list will be rebuilt and ticked sets cleared.", "Rebuild session", apply, true);
+    else apply();
   }
   function finishDraft() {
     var d = S.draft;
@@ -147,16 +160,16 @@
     return { format: "sts-tracker-export", version: 1, exported_at: new Date().toISOString(), app: "STS Log",
       program: { name: P.name, start: S.settings.start },
       sessions: list.map(function (s) {
-        return { uuid: s.uuid, date: s.date, time_start: s.time_start, time_end: s.time_end, routine: "Shortcut to Size P" + s.phase,
-          phase: s.phase, week: s.week, iteration: s.week, day: s.day, day_order: s.day_order,
+        return { uuid: s.uuid, date: s.date, time_start: s.time_start, time_end: s.time_end, routine: "Shortcut to Size P" + s.phase + (modeOf(s) === "home" ? " (home)" : ""),
+          location: modeOf(s), phase: s.phase, week: s.week, iteration: s.week, day: s.day, day_order: s.day_order,
           impression: s.impression ? IMPRESSION[s.impression] : null, notes: s.notes || "", updated_at: s.updated_at || null, logs: exportLogs(s) };
       }) };
   }
   function csvOf(payload) {
-    var rows = [["date", "day", "phase", "week", "exercise", "planned_exercise", "set", "repetitions", "repetition_unit", "weight", "weight_unit", "session_uuid"]];
+    var rows = [["date", "day", "location", "phase", "week", "exercise", "planned_exercise", "set", "repetitions", "repetition_unit", "weight", "weight_unit", "session_uuid"]];
     payload.sessions.forEach(function (s) {
       s.logs.forEach(function (l) {
-        rows.push([s.date, s.day, s.phase, s.week, l.exercise, l.planned_exercise, l.set, l.repetitions, l.repetition_unit === 3 ? "seconds" : "reps", l.weight, l.weight_unit === 2 ? "lb" : "kg", s.uuid]);
+        rows.push([s.date, s.day, s.location, s.phase, s.week, l.exercise, l.planned_exercise, l.set, l.repetitions, l.repetition_unit === 3 ? "seconds" : "reps", l.weight, l.weight_unit === 2 ? "lb" : "kg", s.uuid]);
       });
     });
     return rows.map(function (r) { return r.map(function (v) { v = v == null ? "" : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }).join(","); }).join("\n") + "\n";
@@ -278,10 +291,13 @@
     else if (pos.state === "after") head = '<h1>Programme complete</h1><p class="muted">12 weeks done. Sessions now log as phase 3, week 4. Change the start date in Export to run it again.</p>';
     else head = "<h1>Phase " + pos.phase + " · Week " + pos.week + '</h1><p class="muted">Main lifts ' + weekReps(pos.phase, pos.week) + " · last set " + esc(P.technique[pos.week]) + " · week " + (pos.idx + 1) + " of 12</p>";
     var doneOrders = sessionsFor(pos.phase, pos.week).map(function (s) { return s.day_order; });
+    var mode = S.settings.mode === "home" ? "home" : "gym";
     var next = [1, 2, 3, 4].filter(function (o) { return doneOrders.indexOf(o) < 0; })[0];
     html += '<section class="card status">' + head + "</section>";
-    html += '<section class="stack"><h2>Start a session</h2><div class="days">' + P.days.map(function (d) {
-      var done = doneOrders.indexOf(d.order) >= 0, exs = d.phases[pos.phase];
+    html += '<section class="stack"><div class="row between"><h2>Start a session</h2>' + modeSwitch(mode, "mode") + '</div>' +
+      (mode === "home" ? '<p class="small muted">Kettlebell version. Counts as that day for the week. Weeks 3–4: 6–10 reps with a 3 s lowering.</p>' : "") +
+      '<div class="days">' + P.days.map(function (d) {
+      var done = doneOrders.indexOf(d.order) >= 0, exs = specsFor(d, pos.phase, mode);
       var extra = exs.filter(function (e) { return e.kind !== "main"; }).length ? " + " + (exs.some(function (e) { return e.kind === "calf"; }) ? "calves" : "abs") : "";
       return '<button class="day' + (done ? " done" : "") + (d.order === next ? " next" : "") + '" data-act="start" data-order="' + d.order + '">' +
         '<span class="n">Day ' + d.order + (done ? " · done this week" : d.order === next ? " · up next" : "") + "</span><b>" + esc(d.name) + "</b>" +
@@ -297,9 +313,10 @@
     var d = S.draft;
     if (!d) return '<section class="card"><h2>No session in progress</h2><a class="btn primary" href="#/">Pick a day</a></section>';
     requestWake();
-    var tech = P.technique[d.week];
-    var html = '<section class="card sess-head"><div class="row between"><h1>' + esc(d.day) + '</h1><span class="pill acc">P' + d.phase + " · W" + d.week + "</span></div>" +
-      '<p class="muted small">' + esc(P.technique_text[tech]) + " Rest about " + S.settings.rest + ' s between sets.</p>' +
+    var tech = P.technique[d.week], dm = modeOf(d);
+    var html = '<section class="card sess-head"><div class="row between"><h1>' + esc(d.day) + '</h1><span class="row"><span class="pill' + (dm === "home" ? " acc" : "") + '">' + (dm === "home" ? "Home" : "Gym") + '</span><span class="pill acc">P' + d.phase + " · W" + d.week + "</span></span></div>" +
+      '<p class="muted small">' + esc(techText(d.week, dm)) + " Rest about " + S.settings.rest + ' s between sets.</p>' +
+      '<div class="row between"><span class="small muted">Where</span>' + modeSwitch(dm, "draft-mode") + "</div>" +
       '<div class="pair"><label>Date<input type="date" data-act="draft-date" value="' + esc(d.date) + '"></label>' +
       '<label>Programme week<select data-act="draft-week">' + weekOptions(d.phase, d.week) + "</select></label></div></section>";
     d.exercises.forEach(function (e, i) {
@@ -309,7 +326,8 @@
       var techNote = (e.kind === "main" || e.kind === "calf") ? '<span class="pill">last set ' + esc(tech) + "</span>" : "";
       html += '<section class="card ex' + (e.skipped ? " skipped" : "") + '" data-ex="' + i + '">' +
         '<div class="row between"><div class="stack tight"><span class="small faint">' + tag + '</span><span class="exname">' + esc(e.name) + "</span>" +
-        (e.name !== e.planned ? '<span class="small faint">Swapped from ' + esc(e.planned) + "</span>" : "") + "</div>" +
+        (e.name !== e.planned ? '<span class="small faint">Swapped from ' + esc(e.planned) + "</span>" : "") +
+        (e.note && e.name === e.planned ? '<span class="small muted note">' + esc(e.note) + "</span>" : "") + "</div>" +
         '<div class="exacts"><button class="sm ghost" data-act="swap" data-ex="' + i + '">Swap</button><button class="sm ghost" data-act="skip" data-ex="' + i + '">' + (e.skipped ? "Unskip" : "Skip") + "</button></div></div>" +
         '<div class="row exmeta"><span class="target">' + esc(target) + "</span>" + techNote + "</div>" +
         (last ? '<p class="last exmeta">' + esc(lastText(last)) + "</p>" : "") +
@@ -329,6 +347,11 @@
       '<button class="primary block" data-act="finish">Save session</button><button class="ghost danger block" data-act="discard">Discard session</button></section>';
     return html;
   }
+  function modeSwitch(mode, act) {
+    return '<div class="seg" role="group" aria-label="Gym or home">' + ["gym", "home"].map(function (m) {
+      return '<button class="sm' + (mode === m ? " on" : "") + '" data-act="' + act + '" data-v="' + m + '" aria-pressed="' + (mode === m) + '">' + (m === "gym" ? "Gym" : "Home") + "</button>";
+    }).join("") + "</div>";
+  }
   function weekOptions(phase, week) {
     var o = "";
     for (var p = 1; p <= 3; p++) for (var w = 1; w <= 4; w++) o += '<option value="' + p + "-" + w + '"' + (p === phase && w === week ? " selected" : "") + ">P" + p + " W" + w + " · " + weekReps(p, w) + "</option>";
@@ -342,7 +365,7 @@
       var sets = 0, vol = 0;
       s.exercises.forEach(function (e) { if (e.skipped) return; e.sets.forEach(function (x) { if (x.done) { sets++; if (e.unit !== "s" && x.w && x.r) vol += x.w * x.r; } }); });
       var exp = s.exported_at && !(s.updated_at > s.exported_at);
-      return '<a class="hitem" href="#/history/' + esc(s.uuid) + '"><span><b>' + esc(s.day) + '</b><br><span class="small muted">' + esc(fmtDate(s.date, true)) + " · P" + s.phase + " W" + s.week + "</span></span>" +
+      return '<a class="hitem" href="#/history/' + esc(s.uuid) + '"><span><b>' + esc(s.day) + '</b>' + (modeOf(s) === "home" ? ' <span class="pill acc">Home</span>' : "") + '<br><span class="small muted">' + esc(fmtDate(s.date, true)) + " · P" + s.phase + " W" + s.week + "</span></span>" +
         '<span class="right"><span class="small">' + sets + " sets</span><br>" + (exp ? '<span class="pill ok">exported</span>' : '<span class="pill">not exported</span>') + "</span></a>";
     }).join("") + "</div></section>";
   }
@@ -357,7 +380,7 @@
         rows += "<tr><td>" + (j === 0 ? esc(e.name) : "") + '</td><td class="num">' + (j + 1) + '</td><td class="num">' + (x.w == null ? (e.kind === "abs" ? "BW" : "–") : x.w + " " + esc(s.weight_unit)) + '</td><td class="num">' + (x.r == null ? "–" : x.r + (e.unit === "s" ? " s" : "")) + "</td></tr>";
       });
     });
-    return '<section class="card"><div class="row between"><h1>' + esc(s.day) + '</h1><span class="pill acc">P' + s.phase + " · W" + s.week + "</span></div>" +
+    return '<section class="card"><div class="row between"><h1>' + esc(s.day) + '</h1><span class="row"><span class="pill' + (modeOf(s) === "home" ? " acc" : "") + '">' + (modeOf(s) === "home" ? "Home" : "Gym") + '</span><span class="pill acc">P' + s.phase + " · W" + s.week + "</span></span></div>" +
       '<p class="muted">' + esc(fmtDate(s.date, true)) + " · " + esc(s.time_start || "") + (s.time_end ? "–" + esc(s.time_end) : "") + (s.impression ? " · felt " + { bad: "rough", ok: "OK", good: "strong" }[s.impression] : "") + "</p>" +
       (s.notes ? "<p>" + esc(s.notes) + "</p>" : "") +
       '<table><thead><tr><th>Exercise</th><th class="num">Set</th><th class="num">Weight</th><th class="num">Reps</th></tr></thead><tbody>' + rows + "</tbody></table>" +
@@ -399,6 +422,8 @@
     switch (act) {
       case "save-start": S.settings.start = $("#start").value || nextMonday(); S.settings.unit = $("#unit").value; save(); render(); break;
       case "start": startSession(+b.getAttribute("data-order")); break;
+      case "mode": S.settings.mode = b.getAttribute("data-v"); save(); render(); break;
+      case "draft-mode": if (modeOf(d) !== b.getAttribute("data-v")) rebuildDraft(d.phase, d.week, b.getAttribute("data-v")); break;
       case "tick": {
         var x = d.exercises[ei].sets[si]; x.done = !x.done;
         if (x.done && x.r == null) { var e = d.exercises[ei]; x.r = e.unit === "s" ? e.lo : (e.hi || e.lo); }
@@ -422,7 +447,7 @@
         };
         break;
       }
-      case "swap-reset": { var e4 = d.exercises[ei]; delete S.swaps[e4.key + "|" + e4.planned]; var spec = dayByOrder(d.day_order).phases[d.phase].filter(function (s) { return s.key === e4.key; })[0]; e4.name = e4.planned; e4.wger_names = spec ? spec.weeks[d.week].wger_names : [e4.planned]; save(); closeModal(); render(); break; }
+      case "swap-reset": { var e4 = d.exercises[ei]; delete S.swaps[e4.key + "|" + e4.planned]; var spec = specsFor(dayByOrder(d.day_order), d.phase, modeOf(d)).filter(function (s) { return s.key === e4.key; })[0]; e4.name = e4.planned; e4.wger_names = spec ? spec.weeks[d.week].wger_names : [e4.planned]; save(); closeModal(); render(); break; }
       case "modal-ok": { var fn = modal.onok; if (fn) fn(); closeModal(); break; }
       case "modal-cancel": closeModal(); break;
       case "imp": d.impression = d.impression === b.getAttribute("data-v") ? null : b.getAttribute("data-v"); save(); render(); break;
@@ -454,13 +479,9 @@
     var t = ev.target, act = t.getAttribute("data-act"), d = S.draft;
     if (act === "draft-date" && d && t.value) { d.date = t.value; save(); }
     if (act === "draft-week" && d) {
-      var pw = t.value.split("-").map(Number), keep = d;
-      var nd = buildDraft(keep.day_order, pw[0], pw[1], keep.date, keep.uuid);
-      nd.time_start = keep.time_start; nd.notes = keep.notes; nd.impression = keep.impression; nd.created_at = keep.created_at;
-      var ticked = keep.exercises.some(function (e) { return e.sets.some(function (x) { return x.done; }); });
-      var apply = function () { S.draft = nd; save(); render(); };
-      if (ticked) confirmBox("Change programme week?", "The exercise list will be rebuilt and ticked sets cleared.", "Change week", apply, true); else apply();
-      if (ticked) t.value = keep.phase + "-" + keep.week;
+      var pw = t.value.split("-").map(Number);
+      t.value = d.phase + "-" + d.week; // re-rendered on apply
+      rebuildDraft(pw[0], pw[1], modeOf(d));
     }
     if (act === "set-start" && t.value) { S.settings.start = t.value; save(); toast("Start date saved"); }
     if (act === "set-unit") { S.settings.unit = t.value; save(); }
